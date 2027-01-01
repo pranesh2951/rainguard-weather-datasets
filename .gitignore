@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+!.env.example
+.dev.vars
+*secret*
+*token*.txt
+*.pem
+*.key
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+*.zip
